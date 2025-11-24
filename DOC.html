@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Documentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header>JavaScript Documentation</header>
+    <a href="#Introduction" class="nav-link">Introduction</a>
+    <a href="#Variables" class="nav-link">Variables</a>
+    <a href="#Functions" class="nav-link">Functions</a>
+    <a href="#Loops" class="nav-link">Loops</a>
+    <a href="#Objects" class="nav-link">Objects</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>JavaScript is a versatile programming language primarily used for enhancing web pages to provide dynamic functionality.</p>
+      <p>It allows developers to create interactive effects within web browsers, making the user experience more engaging.</p>
+      <code>console.log("Hello, world!");</code>
+      <ul>
+        <li>Client-side scripting</li>
+        <li>Event handling</li>
+        <li>DOM manipulation</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Variables">
+      <header>Variables</header>
+      <p>Variables in JavaScript are used to store data values. You can declare them using <code>var</code>, <code>let</code>, or <code>const</code>.</p>
+      <p>Each has different scoping rules and behaviors.</p>
+      <code>let name = "Ervince";</code>
+      <code>const pi = 3.14159;</code>
+      <ul>
+        <li><code>var</code> has function scope</li>
+        <li><code>let</code> and <code>const</code> have block scope</li>
+        <li><code>const</code> values cannot be reassigned</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Functions">
+      <header>Functions</header>
+      <p>Functions are reusable blocks of code designed to perform a particular task.</p>
+      <p>You can define functions using the <code>function</code> keyword or arrow syntax.</p>
+      <code>
+        function greet() {
+          return "Hello!";
+        }
+      </code>
+      <code>
+        const greet = () => "Hello!";
+      </code>
+      <ul>
+        <li>Functions help with modular programming</li>
+        <li>Can accept parameters and return values</li>
+        <li>Encourages code reuse</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Loops">
+      <header>Loops</header>
+      <p>Loops are used to repeatedly run a block of code until a condition is met.</p>
+      <p>Common loops include <code>for</code>, <code>while</code>, and <code>do...while</code>.</p>
+      <code>
+        for (let i = 0; i < 5; i++) {
+          console.log(i);
+        }
+      </code>
+      <ul>
+        <li>For loop</li>
+        <li>While loop</li>
+        <li>Do-while loop</li>
+      </ul>
+    </section>
+
+    <section class="main-section" id="Objects">
+      <header>Objects</header>
+      <p>Objects store collections of key-value pairs and are a cornerstone of JavaScript.</p>
+      <p>They allow structured data representation.</p>
+      <code>
+        const car = {
+          make: "Toyota",
+          model: "Corolla",
+          year: 2022
+        };
+      </code>
+      <code>console.log(car.make);</code>
+      <ul>
+        <li>Object properties store data</li>
+        <li>Objects can contain methods</li>
+        <li>Objects can be nested</li>
+      </ul>
+    </section>
+  </main>
+</body>
